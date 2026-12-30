@@ -1,7 +1,8 @@
 import "./App.css";
 import Confetti from "./Confetti";
 
-const shareMessage = "I just ran my first container using Docker";
+const shareMessage =
+  "I just configured my Docker environment! Check it out here: ";
 const shareLink = "https://docker.com/";
 
 const App = () => {
@@ -11,7 +12,7 @@ const App = () => {
       <header className="App-header">
         <h1 style={{ marginBottom: "0px" }}>Congratulations!!!</h1>
         <p style={{ marginTop: "10px", marginBottom: "50px" }}>
-          You ran your first container.
+          You configured your Docker environment!!!!!!!!
         </p>
         <div>
           <a
