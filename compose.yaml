@@ -1,0 +1,22 @@
+services:
+  # "web" is the name we chose for our one service (the React website)
+  web:
+    # Build the image from the Dockerfile in this folder
+    build: .
+
+    # "your computer:container", same as -p 8088:3000
+    ports:
+      - "8088:3000"
+
+    # Used by "docker compose watch": rebuild the image and replace
+    # the container whenever one of these files changes
+    develop:
+      watch:
+        - action: rebuild
+          path: ./src
+        - action: rebuild
+          path: ./public
+        - action: rebuild
+          path: ./package.json
+        - action: rebuild
+          path: ./package-lock.json
